@@ -8,6 +8,8 @@ class Student {
         this.name = name;
         this.marks = marks;
     }
+    // sdfghjk
+    //sathwik is gay
 
     public String toString() {
         return name + " - " + marks;
